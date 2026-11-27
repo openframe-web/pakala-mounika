@@ -121,6 +121,11 @@ label{display:block;font-weight:500;font-size:.9rem;margin:14px 0 6px}
 input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:var(--bg);color:var(--ink)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--brand);border-color:transparent}
 form .btn{width:100%;justify-content:center;margin-top:20px}
+.share{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow);text-align:center;display:grid;gap:12px;justify-items:center}
+.share img{width:110px;height:110px;border-radius:50%;border:5px solid var(--accent);object-fit:cover}
+.share .te{color:var(--brand);font-weight:700}
+.share .btn{width:100%;justify-content:center}
+.btn-wa{background:#25d366;color:#08311a}
 .note{font-size:.8rem;color:var(--muted);margin-top:10px;text-align:center}
 
 /* Footer */
@@ -165,7 +170,7 @@ footer small{display:block;margin-top:22px;font-size:.78rem;opacity:.7}
 <!-- =========================================================
   EDIT HERE: all key campaign details live in CONFIG (bottom of
   this file, in the <script>). Text sections below can be edited
-  directly. Search for [ ] brackets to find placeholders.
+  directly.
 ========================================================== -->
 
 <header>
@@ -175,9 +180,9 @@ footer small{display:block;margin-top:22px;font-size:.78rem;opacity:.7}
       <li><a href="#about">About</a></li>
       <li><a href="#agenda">Agenda</a></li>
       <li><a href="#promise">Promise</a></li>
-      <li><a href="#join">Join Us</a></li>
+      <li><a href="#join">Spread the Word</a></li>
     </ul>
-    <a href="#join" class="btn btn-brand">Volunteer</a>
+    <a href="#join" class="btn btn-brand">Share</a>
     <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
   </nav>
 </header>
@@ -194,7 +199,7 @@ footer small{display:block;margin-top:22px;font-size:.78rem;opacity:.7}
         <p class="lead">Let us pave the way for our village's progress. A clean, transparent and people-first Panchayat — where every family is heard and every rupee is accounted for.</p>
         <div class="ctas">
           <a href="#agenda" class="btn btn-primary">See Our Agenda</a>
-          <a href="#join" class="btn btn-outline">Join the Campaign</a>
+          <a href="#join" class="btn btn-outline">Spread the Word</a>
         </div>
       </div>
       <div class="portrait">
@@ -230,15 +235,15 @@ footer small{display:block;margin-top:22px;font-size:.78rem;opacity:.7}
       <div class="about">
         <div class="reveal">
           <!-- EDIT: replace with Mounika's real background -->
-          <p>Pakala Mounika, wife of Sri Pakala Nagaraju, is contesting for Sarpanch of Chirala Nagar Gram Panchayat on the <b>Basket</b> symbol. [Add a few lines about her background, education and work in the village.]</p>
-          <p>[Describe her community involvement — e.g. self-help groups, youth activities, helping families access government schemes.]</p>
+          <p>Pakala Mounika, wife of Sri Pakala Nagaraju, is contesting for Sarpanch of Chirala Nagar Gram Panchayat on the <b>Basket</b> symbol.</p>
+          <p>She is committed to the all-round development of Chirala Nagar — clean water, good roads, better schools and a Panchayat that works openly for every family.</p>
           <blockquote>“Our village deserves a Panchayat that listens, acts and answers to the people.”</blockquote>
           <p>She is standing for Sarpanch to bring honest leadership, faster development and equal opportunity to every ward.</p>
         </div>
         <div class="facts reveal">
           <div class="fact"><div class="ic">🏡</div><b>Family</b><span>Wife of Sri Pakala Nagaraju</span></div>
-          <div class="fact"><div class="ic">🎓</div><b>Education</b><span>[Qualification]</span></div>
-          <div class="fact"><div class="ic">🤝</div><b>Service</b><span>[Years / type of community work]</span></div>
+          <div class="fact"><div class="ic">🗳️</div><b>Polling Day</b><span>29 November 2026</span></div>
+          <div class="fact"><div class="ic">🤝</div><b>For Every Ward</b><span>Equal development for all</span></div>
           <div class="fact"><div class="ic">🧺</div><b>Symbol: Basket</b><span class="te">బుట్ట గుర్తు</span></div>
         </div>
       </div>
@@ -290,39 +295,27 @@ footer small{display:block;margin-top:22px;font-size:.78rem;opacity:.7}
   <section id="join" class="agenda-bg">
     <div class="wrap">
       <div class="head reveal">
-        <div class="kicker">Get Involved</div>
-        <h2>Join the Campaign</h2>
-        <div class="te">మాతో చేరండి</div>
+        <div class="kicker">Spread the Word</div>
+        <h2>Vote on 29 November</h2>
+        <div class="te">నవంబర్ 29న బుట్ట గుర్తుకే ఓటు వేయండి</div>
       </div>
       <div class="join">
         <div class="info reveal">
-          <p>Volunteer, share your ideas for the village, or simply tell us what matters to your family. Every voice counts.</p>
+          <p>Every vote counts. Remind your family, friends and neighbours to vote for Pakala Mounika on polling day.</p>
           <div class="contact-list">
-            <a id="callLink" href="#"><span class="ic">📞</span><div><small>Call</small><b data-cfg="phone"></b></div></a>
-            <a id="waLink" href="#" target="_blank" rel="noopener"><span class="ic">💬</span><div><small>WhatsApp</small><b>Message the campaign</b></div></a>
-            <div><span class="ic">📍</span><div><small>Campaign Office</small><b data-cfg="office"></b></div></div>
+            <div><span class="ic">📅</span><div><small>Polling Day</small><b>Sunday, 29 November 2026</b></div></div>
+            <div><span class="ic">🧺</span><div><small>Find this symbol on the ballot</small><b>Basket · <span class="te">బుట్ట</span></b></div></div>
+            <div><span class="ic">🪪</span><div><small>Don't forget</small><b>Carry your Voter ID card</b></div></div>
           </div>
         </div>
-        <form class="reveal" id="joinForm">
-          <h3>I want to support Mounika</h3>
-          <label for="name">Full name</label>
-          <input id="name" required placeholder="Your name">
-          <label for="ph">Phone number</label>
-          <input id="ph" type="tel" required placeholder="10-digit mobile number" pattern="[0-9]{10}">
-          <label for="ward">Ward number</label>
-          <input id="ward" placeholder="e.g. 5">
-          <label for="help">How would you like to help?</label>
-          <select id="help">
-            <option>Volunteer door-to-door</option>
-            <option>Share an idea / concern</option>
-            <option>Spread the word on WhatsApp</option>
-            <option>Help on polling day</option>
-          </select>
-          <label for="msg">Message (optional)</label>
-          <textarea id="msg" rows="3" placeholder="Your message"></textarea>
-          <button class="btn btn-primary" type="submit">Send via WhatsApp</button>
-          <p class="note">Opens WhatsApp with your details filled in.</p>
-        </form>
+        <div class="share reveal">
+          <img src="basket-symbol.jpg" alt="Basket symbol">
+          <h3>Share with everyone you know</h3>
+          <p class="te">పాకల మౌనిక గారికి – బుట్ట గుర్తుకే మన ఓటు!</p>
+          <a class="btn btn-wa" id="shareWa" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
+          <button class="btn btn-brand" id="shareBtn" type="button">Copy / Share Link</button>
+          <p class="note" id="shareNote">Opens WhatsApp so you can send this website to your contacts and groups.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -333,37 +326,32 @@ footer small{display:block;margin-top:22px;font-size:.78rem;opacity:.7}
     <div class="big">Vote Basket 🧺 · Pakala <span>Mounika</span></div>
     <span class="te">మన ఊరి అభివృద్ధికి బాటలు వేద్దాం – బుట్ట గుర్తుకే మన ఓటు వేద్దాం!</span>
     <a href="#home" class="btn btn-primary">Back to top ↑</a>
-    <small data-cfg="disclaimer"></small>
   </div>
 </footer>
 
-<a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Share on WhatsApp">💬</a>
 
 <script>
 /* ================== EDIT CAMPAIGN DETAILS HERE ================== */
 const CONFIG = {
   village:     "Chirala Nagar",
-  pollDate:    "2026-12-20T07:00:00+05:30",   // polling day & time (IST)
-  pollDateText:"[20 December 2026]",
-  phone:       "+91 [98XXX XXXXX]",
-  whatsapp:    "91XXXXXXXXXX",                 // digits only, with country code
-  office:      "[Campaign office address]",
-  disclaimer:  "Published by [Campaign Committee name / Printer & publisher details as required by the State Election Commission]."
+  pollDate:    "2026-11-29T07:00:00+05:30",   // polling day & time (IST)
+  pollDateText:"29 November 2026"
 };
 /* ================================================================ */
 
 document.querySelectorAll("[data-cfg]").forEach(el => el.textContent = CONFIG[el.dataset.cfg] ?? "");
 
-const wa = (text="") => `https://wa.me/${CONFIG.whatsapp}${text ? "?text=" + encodeURIComponent(text) : ""}`;
-document.getElementById("callLink").href = "tel:" + CONFIG.phone.replace(/[^\d+]/g, "");
-document.getElementById("waLink").href = wa("Namaste, I support Pakala Mounika (Basket symbol) for Sarpanch of Chirala Nagar.");
-document.getElementById("waFloat").href = wa("Namaste, I support Pakala Mounika (Basket symbol) for Sarpanch of Chirala Nagar.");
-
-document.getElementById("joinForm").addEventListener("submit", e => {
-  e.preventDefault();
-  const v = id => document.getElementById(id).value.trim();
-  const text = `Namaste! I want to support Pakala Mounika.\nName: ${v("name")}\nPhone: ${v("ph")}\nWard: ${v("ward") || "-"}\nHelp: ${v("help")}\nMessage: ${v("msg") || "-"}`;
-  window.open(wa(text), "_blank");
+const shareText = "Vote for Pakala Mounika – Basket symbol (బుట్ట గుర్తు) – Sarpanch, Chirala Nagar. Polling day: 29 November.\n" + location.href;
+const waShare = "https://wa.me/?text=" + encodeURIComponent(shareText);
+document.getElementById("shareWa").href = waShare;
+document.getElementById("waFloat").href = waShare;
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const note = document.getElementById("shareNote");
+  try {
+    if (navigator.share) { await navigator.share({ title: document.title, text: shareText }); return; }
+    await navigator.clipboard.writeText(location.href); note.textContent = "Link copied! Paste it anywhere to share.";
+  } catch (e) { note.textContent = location.href; }
 });
 
 function tick(){
@@ -371,6 +359,7 @@ function tick(){
   document.getElementById("d").textContent = Math.floor(diff / 864e5);
   document.getElementById("h").textContent = Math.floor(diff / 36e5) % 24;
   document.getElementById("m").textContent = Math.floor(diff / 6e4) % 60;
+  if (diff === 0) document.getElementById("count").innerHTML = '<div style="padding:10px 18px"><b style="font-size:1.1rem">Polling is on today – Go vote!</b></div>';
 }
 tick(); setInterval(tick, 30000);
 
