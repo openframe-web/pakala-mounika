@@ -68,7 +68,7 @@ transitions) and re-render with `--plan`.
 - **Cost:** each planning or review call sends small preview JPEGs (≤768 px) of your media to Claude. Use
   `--review 0` or a lower `--effort` to spend less.
 - **Voice-over** uses FFmpeg's built-in Flite voices, which work offline but sound robotic. For a natural voice,
-  record or generate narration elsewhere, then pass it as `--music`, or add it to a clip.
+  use `--no-voiceover` and keep a clip's recorded speech, or swap the `flite` step in `render.py` for a TTS service.
 - **Non-Latin text** needs a font for that script installed (e.g. `fonts-noto` on Linux), or pass `--font`.
 - Safety refusals fall back to another model automatically (server-side `fallbacks: "default"`).
 
