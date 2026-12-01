@@ -17,7 +17,7 @@ export function Panel({ title, children, className = "", action }: { title?: str
     <section className={`rounded-2xl border border-line bg-white p-5 ${className}`}>
       {title && (
         <div className="mb-4 flex items-center justify-between gap-2">
-          <h2 className="font-display text-lg">{title}</h2>
+          <h2 className="font-display text-xl">{title}</h2>
           {action}
         </div>
       )}

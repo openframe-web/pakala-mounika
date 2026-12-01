@@ -77,7 +77,7 @@ export function ProductCard({ p, priority = false }: { p: ProductCardData; prior
       <div className="mt-4 flex flex-1 flex-col px-0.5">
         <div className="flex items-start gap-2">
           <VegMark veg={p.veg} className="mt-1" />
-          <h3 className="font-display text-[1.12rem] leading-snug text-cocoa">
+          <h3 className="font-display text-[1.3rem] leading-tight text-cocoa">
             <Link href={`/products/${p.slug}`} className="hover:text-saffron-deep">
               {p.name}
             </Link>

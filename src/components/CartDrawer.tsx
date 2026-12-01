@@ -122,7 +122,7 @@ export function CartDrawer() {
                     <div className="flex flex-1 flex-col">
                       <div className="flex justify-between gap-2">
                         <div>
-                          <p className="font-display text-[1.05rem] leading-tight">{q?.name ?? l.name}</p>
+                          <p className="font-display text-[1.2rem] leading-tight">{q?.name ?? l.name}</p>
                           <p className="mt-0.5 text-xs text-muted">
                             {q?.variantLabel ?? l.variantLabel}
                             {optionText(q?.options ?? l.options) && ` · ${optionText(q?.options ?? l.options)}`}

@@ -18,8 +18,8 @@
   --color-chilli: #a4321b;
   --color-line: #e7d8bd;
 
-  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
-  --font-sans: "Manrope Variable", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif;
+  --font-sans: "Jost Variable", "Jost", ui-sans-serif, system-ui, sans-serif;
   --font-telugu: "Noto Serif Telugu", serif;
 
   --shadow-soft: 0 1px 2px rgb(46 26 16 / 0.04), 0 8px 24px -12px rgb(46 26 16 / 0.18);
@@ -57,8 +57,15 @@
   }
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
-    font-optical-sizing: auto;
-    letter-spacing: -0.015em;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+  }
+  h1 {
+    font-weight: 500;
+    letter-spacing: -0.012em;
+  }
+  em {
+    font-weight: 500;
   }
   ::selection {
     background: var(--color-turmeric);

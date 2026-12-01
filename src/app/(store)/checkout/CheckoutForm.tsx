@@ -305,7 +305,7 @@ export function CheckoutForm({
                       <span className="absolute -right-1.5 -top-1.5 grid h-6 min-w-6 place-items-center rounded-full bg-cocoa px-1 text-xs font-bold text-ivory">{l.qty}</span>
                     </span>
                     <span className="flex-1 text-sm">
-                      <b className="block font-display text-base font-normal">{l.name}</b>
+                      <b className="block font-display text-lg font-normal">{l.name}</b>
                       <span className="text-muted">{l.variantLabel}{optionText(l.options) && ` · ${optionText(l.options)}`}</span>
                       {l.problem && <span className="block text-xs font-bold text-chilli">{l.problem}</span>}
                     </span>

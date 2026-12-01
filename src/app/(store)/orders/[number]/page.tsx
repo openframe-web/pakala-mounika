@@ -98,7 +98,7 @@ export default async function OrderPage({ params, searchParams }: { params: Prom
               {items.map((i) => (
                 <li key={i.id} className="flex justify-between gap-4 py-3 text-sm">
                   <span>
-                    <b className="font-display text-base font-normal">{i.name}</b>
+                    <b className="font-display text-lg font-normal">{i.name}</b>
                     <span className="block text-muted">
                       {i.variantLabel} × {i.qty}
                       {i.options?.garlic && ` · ${i.options.garlic === "with" ? "With garlic" : "No garlic"}`}
@@ -118,7 +118,7 @@ export default async function OrderPage({ params, searchParams }: { params: Prom
           </section>
           <aside className="space-y-4">
             <div className="card p-6 text-sm">
-              <h3 className="font-display text-lg">Delivering to</h3>
+              <h3 className="font-display text-xl">Delivering to</h3>
               <p className="mt-2 leading-relaxed text-brown-soft">
                 {o.address.name}<br />
                 {o.address.line1}<br />
@@ -131,7 +131,7 @@ export default async function OrderPage({ params, searchParams }: { params: Prom
               )}
             </div>
             <div className="card p-6 text-sm">
-              <h3 className="font-display text-lg">Need help?</h3>
+              <h3 className="font-display text-xl">Need help?</h3>
               <p className="mt-2 text-brown-soft">Questions or changes? Message us with your order number.</p>
               <a href={whatsappLink(`Hi! A question about order ${o.number}.`)} target="_blank" rel="noopener noreferrer" className="btn btn-outline mt-4 min-h-10 w-full">
                 WhatsApp us

@@ -93,14 +93,14 @@ export function Header({ categories }: { categories: Cat[] }) {
                       <div className="grid animate-fade-up grid-cols-2 gap-1 rounded-3xl border border-line bg-ivory p-3 shadow-lift [animation-duration:.25s]">
                         {categories.map((c) => (
                           <Link key={c.slug} href={`/shop/${c.slug}`} className="group rounded-2xl p-3.5 transition hover:bg-sand/60">
-                            <span className="block font-display text-lg text-cocoa group-hover:text-saffron-deep">{c.name}</span>
+                            <span className="block font-display text-xl text-cocoa group-hover:text-saffron-deep">{c.name}</span>
                             <span className="text-xs text-muted">
                               <span className="font-telugu">{c.teluguName}</span> · {c.count} items
                             </span>
                           </Link>
                         ))}
                         <Link href="/shop" className="flex items-center justify-between rounded-2xl bg-cocoa p-3.5 text-ivory transition hover:bg-brown">
-                          <span className="font-display text-lg">Shop everything</span>
+                          <span className="font-display text-xl">Shop everything</span>
                           <ArrowRight className="h-4 w-4" />
                         </Link>
                       </div>
@@ -258,7 +258,7 @@ function SearchOverlay({ onClose }: { onClose: () => void }) {
                       )}
                     </span>
                     <span className="flex-1">
-                      <span className="block font-display text-lg text-cocoa">{h.name}</span>
+                      <span className="block font-display text-xl text-cocoa">{h.name}</span>
                       <span className="text-xs text-muted">{h.categoryName}</span>
                     </span>
                     <span className="text-sm font-bold">from {inr(h.minPrice)}</span>

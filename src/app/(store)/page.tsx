@@ -77,11 +77,11 @@ export default async function Home() {
             </div>
             <div className="absolute -left-3 top-[52%] hidden animate-fade-up rounded-2xl bg-ivory/95 px-4 py-3 shadow-lift backdrop-blur [animation-delay:.4s] sm:block">
               <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-gold">Made to order</p>
-              <p className="font-display text-lg">Rolled fresh, never stocked</p>
+              <p className="font-display text-xl">Rolled fresh, never stocked</p>
             </div>
             <div className="absolute -right-2 bottom-[6%] animate-fade-up rounded-2xl bg-cocoa px-4 py-3 text-ivory shadow-lift [animation-delay:.6s]">
               <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-turmeric">Free delivery</p>
-              <p className="font-display text-lg">on orders above ₹1,499</p>
+              <p className="font-display text-xl">on orders above ₹1,499</p>
             </div>
           </div>
         </div>
@@ -214,7 +214,7 @@ export default async function Home() {
                 <div className="relative aspect-square overflow-hidden rounded-full border-4 border-white shadow-soft transition duration-500 group-hover:shadow-lift">
                   <ProductArt art={p.art} title={p.name} className="h-full w-full scale-125 transition-transform duration-700 group-hover:scale-[1.35]" />
                 </div>
-                <p className="mt-4 text-center font-display text-lg leading-tight group-hover:text-saffron-deep">{p.name}</p>
+                <p className="mt-4 text-center font-display text-xl leading-tight group-hover:text-saffron-deep">{p.name}</p>
                 <p className="text-center text-sm text-muted">from ₹{p.minPrice}</p>
               </Link>
             ))}
@@ -342,7 +342,7 @@ export default async function Home() {
                   <div className="relative aspect-square overflow-hidden rounded-[1.1rem]">
                     <ProductArt art={p.art} title={p.name} className="h-full w-full transition duration-700 group-hover:scale-105" />
                   </div>
-                  <p className="px-2 pb-1 pt-3 font-display text-[1.05rem] leading-tight">{p.name}</p>
+                  <p className="px-2 pb-1 pt-3 font-display text-[1.2rem] leading-tight">{p.name}</p>
                   <p className="px-2 pb-2 text-xs text-ivory/60">from ₹{p.minPrice}</p>
                 </Link>
               ))}

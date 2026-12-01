@@ -28,7 +28,7 @@ export default async function ReviewsAdmin() {
               {r.verified && <span className="rounded-full bg-leaf/10 px-2 py-0.5 text-xs font-bold text-leaf">Verified buyer</span>}
               <span className={`ml-auto rounded-full px-2.5 py-1 text-xs font-bold ${r.approved ? "bg-leaf/10 text-leaf" : "bg-turmeric/25"}`}>{r.approved ? "Published" : "Pending"}</span>
             </div>
-            {r.title && <p className="mt-3 font-display text-lg">{r.title}</p>}
+            {r.title && <p className="mt-3 font-display text-xl">{r.title}</p>}
             <p className="mt-1 text-sm text-brown-soft">{r.body}</p>
             <form action={moderateReview} className="mt-4 flex gap-2">
               <input type="hidden" name="id" value={r.id} />

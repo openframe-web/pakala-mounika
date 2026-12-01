@@ -30,7 +30,7 @@ export function Logo({ light = false }: { light?: boolean }) {
     <span className="flex items-center gap-2.5">
       <LogoMark />
       <span className="leading-none">
-        <span className={`block font-display text-[1.45rem] font-medium tracking-tight ${light ? "text-ivory" : "text-cocoa"}`}>{brand.name}</span>
+        <span className={`block font-display text-[1.6rem] font-semibold tracking-tight ${light ? "text-ivory" : "text-cocoa"}`}>{brand.name}</span>
         <span className={`hidden text-[0.58rem] sm:block font-bold uppercase tracking-[0.28em] ${light ? "text-gold-soft" : "text-gold"}`}>{brand.descriptor}</span>
       </span>
     </span>

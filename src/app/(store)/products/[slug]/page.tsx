@@ -261,7 +261,7 @@ export default async function ProductPage({ params }: Props) {
                     {r.createdAt.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}
                   </time>
                 </div>
-                {r.title && <h3 className="mt-3 font-display text-lg">{r.title}</h3>}
+                {r.title && <h3 className="mt-3 font-display text-xl">{r.title}</h3>}
                 <p className="mt-2 leading-relaxed text-brown-soft">{r.body}</p>
                 <p className="mt-4 text-sm">
                   <b>{r.name}</b>

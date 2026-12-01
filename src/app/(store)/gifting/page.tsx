@@ -47,7 +47,7 @@ export default async function GiftingPage() {
                 ["Made fresh and delivered", "Your boxes are made in small batches and packed for the occasion."],
               ].map(([t, d], i) => (
                 <li key={t} className="flex gap-4">
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-cocoa font-display text-lg text-turmeric">{i + 1}</span>
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-cocoa font-display text-xl text-turmeric">{i + 1}</span>
                   <div>
                     <p className="font-display text-xl">{t}</p>
                     <p className="mt-1 text-brown-soft">{d}</p>

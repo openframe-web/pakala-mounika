@@ -196,7 +196,7 @@ export function ProductPurchase({ p }: { p: ProductCardData }) {
       <div className={`fixed inset-x-0 bottom-0 z-40 border-t border-line bg-ivory/95 px-4 pb-[calc(env(safe-area-inset-bottom)+12px)] pt-3 backdrop-blur-xl transition-transform duration-300 lg:hidden ${showBar ? "translate-y-0" : "translate-y-full"}`}>
         <div className="flex items-center gap-3 pr-16">
           <div className="min-w-0 flex-1">
-            <p className="truncate font-display text-[1.02rem]">{p.name}</p>
+            <p className="truncate font-display text-[1.3rem]">{p.name}</p>
             <p className="text-sm font-bold">
               {inr(unit)} <span className="font-normal text-muted">· {v?.label}</span>
             </p>
