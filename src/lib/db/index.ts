@@ -3,6 +3,7 @@ import path from "node:path";
 import type { NodePgDatabase } from "drizzle-orm/node-postgres";
 import * as schema from "./schema";
 import { seed } from "./seed";
+import { syncDefaultPhotos } from "./default-photos";
 
 export type DB = NodePgDatabase<typeof schema>;
 
@@ -31,6 +32,7 @@ async function connect(): Promise<DB> {
     const db = drizzle(pool, { schema });
     await migrate(db, { migrationsFolder });
     await seed(db);
+    await syncDefaultPhotos(db);
     return db;
   }
   const { PGlite } = await import("@electric-sql/pglite");
@@ -46,6 +48,7 @@ async function connect(): Promise<DB> {
   const db = drizzle(client, { schema });
   await migrate(db, { migrationsFolder });
   await seed(db as unknown as DB);
+  await syncDefaultPhotos(db as unknown as DB);
   return db as unknown as DB;
 }
 

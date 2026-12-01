@@ -81,6 +81,7 @@ export function Footer({ categories }: { categories: { slug: string; name: strin
               <li><Link href="/policies/privacy" className="hover:text-white">Privacy</Link></li>
               <li><Link href="/policies/terms" className="hover:text-white">Terms</Link></li>
               <li><Link href="/our-story" className="hover:text-white">Our story</Link></li>
+              <li><Link href="/photo-credits" className="hover:text-white">Photo credits</Link></li>
             </ul>
           </div>
         </nav>
