@@ -1,0 +1,1153 @@
+[
+ {
+  "slug": "amla-pickle",
+  "name": "Amla Pickle",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": true,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 140
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": true,
+  "jarExtra": 20,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "ariselu",
+  "name": "Ariselu",
+  "category": "sweets",
+  "veg": true,
+  "tagline": "",
+  "bestseller": true,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 190
+   },
+   {
+    "label": "500 g",
+    "price": 380
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "atukula-mixture-poha-chivda",
+  "name": "Atukula Mixture (Poha Chivda)",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 150
+   },
+   {
+    "label": "500 g",
+    "price": 220
+   },
+   {
+    "label": "1 kg",
+    "price": 400
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "avisa-karam-podi-flax-seeds-powder",
+  "name": "Avisa Karam Podi (Flax Seeds Powder)",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 600
+   }
+  ],
+  "garlicOption": true,
+  "jarExtra": 20,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "biryani-masala",
+  "name": "Biryani Masala",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 400
+   },
+   {
+    "label": "1 kg",
+    "price": 660
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "boondi-laddu",
+  "name": "Boondi Laddu",
+  "category": "sweets",
+  "veg": true,
+  "tagline": "Made fresh with ghee & cashews",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 190
+   },
+   {
+    "label": "500 g",
+    "price": 380
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "butter-murukulu",
+  "name": "Butter Murukulu",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 150
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "chekodilu",
+  "name": "Chekodilu",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "Crunchy rice-flour rings",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 140
+   },
+   {
+    "label": "500 g",
+    "price": 280
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "chicken-masala",
+  "name": "Chicken Masala",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 660
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "chicken-pickle-with-bone",
+  "name": "Chicken Pickle with Bone",
+  "category": "pickles",
+  "veg": false,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 280
+   },
+   {
+    "label": "500 g",
+    "price": 560
+   },
+   {
+    "label": "1 kg",
+    "price": 1050
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "chicken-pickle",
+  "name": "Chicken Pickle",
+  "category": "pickles",
+  "veg": false,
+  "tagline": "Boneless chicken slow-cooked in spices and oil",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 380
+   },
+   {
+    "label": "500 g",
+    "price": 750
+   },
+   {
+    "label": "1 kg",
+    "price": 1500
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "cornflakes-mixture",
+  "name": "Cornflakes Mixture",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 150
+   },
+   {
+    "label": "500 g",
+    "price": 220
+   },
+   {
+    "label": "1 kg",
+    "price": 400
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "dryfruit-laddu",
+  "name": "Dryfruit Laddu",
+  "category": "sweets",
+  "veg": true,
+  "tagline": "Dates, nuts and seeds — no added sugar",
+  "bestseller": true,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 400
+   },
+   {
+    "label": "500 g",
+    "price": 700
+   },
+   {
+    "label": "1 kg",
+    "price": 1500
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 20
+ },
+ {
+  "slug": "garam-masala",
+  "name": "Garam Masala",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 200
+   },
+   {
+    "label": "500 g",
+    "price": 400
+   },
+   {
+    "label": "1 kg",
+    "price": 800
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "garlic-pickle",
+  "name": "Garlic Pickle",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 250
+   },
+   {
+    "label": "500 g",
+    "price": 450
+   },
+   {
+    "label": "1 kg",
+    "price": 900
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "gavvalu",
+  "name": "Gavvalu",
+  "category": "sweets",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 320
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "ginger-pickle-allam-pachadi",
+  "name": "Ginger Pickle (Allam Pachadi)",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "gongura-pandu-mirchi",
+  "name": "Gongura Pandu Mirchi",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": true,
+  "jarExtra": 20,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "gongura-pickle",
+  "name": "Gongura Pickle",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": true,
+  "jarExtra": 20,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "idly-karam-podi",
+  "name": "Idly Karam Podi",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 640
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "jonna-murukulu-jowar-flour",
+  "name": "Jonna Murukulu (Jowar Flour)",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 150
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "kakarakaya-karam-podi",
+  "name": "Kakarakaya Karam Podi",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 600
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "kandi-podi",
+  "name": "Kandi Podi",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 600
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "kara-boondi",
+  "name": "Kara Boondi",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 170
+   },
+   {
+    "label": "500 g",
+    "price": 340
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "karvepaku-podi",
+  "name": "Karvepaku Podi",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 640
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "kobbari-karam-podi",
+  "name": "Kobbari Karam Podi",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 170
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "lemon-pickle",
+  "name": "Lemon Pickle",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "mango-pickle-avakaya",
+  "name": "Mango Pickle (Avakaya)",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "mango-pickle-nuvvula-avakaya",
+  "name": "Mango Pickle (Nuvvula Avakaya)",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 650
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "mixture",
+  "name": "Mixture",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 170
+   },
+   {
+    "label": "500 g",
+    "price": 340
+   },
+   {
+    "label": "1 kg",
+    "price": 680
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "munagaku-podi",
+  "name": "Munagaku Podi",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 640
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "murukulu-karapusa",
+  "name": "Murukulu (Karapusa)",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 150
+   },
+   {
+    "label": "500 g",
+    "price": 220
+   },
+   {
+    "label": "1 kg",
+    "price": 400
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "mutton-pickle",
+  "name": "Mutton Pickle",
+  "category": "pickles",
+  "veg": false,
+  "tagline": "Tender boneless mutton in a deep, slow-roasted masala",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 580
+   },
+   {
+    "label": "500 g",
+    "price": 1150
+   },
+   {
+    "label": "1 kg",
+    "price": 2300
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "nuvvula-karam-podi",
+  "name": "Nuvvula Karam Podi",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 600
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "nuvvula-laddu",
+  "name": "Nuvvula Laddu",
+  "category": "sweets",
+  "veg": true,
+  "tagline": "Sesame & jaggery",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 320
+   },
+   {
+    "label": "1 kg",
+    "price": 640
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 20
+ },
+ {
+  "slug": "palli-karam-podi",
+  "name": "Palli Karam Podi",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 660
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "prawns-pickle",
+  "name": "Prawns Pickle",
+  "category": "pickles",
+  "veg": false,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 580
+   },
+   {
+    "label": "500 g",
+    "price": 1150
+   },
+   {
+    "label": "1 kg",
+    "price": 2300
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": 20,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "pulihora-paste",
+  "name": "Pulihora Paste",
+  "category": "instant-mix",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 230
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "ragi-laddu",
+  "name": "Ragi Laddu (Jaggery Finger Millet)",
+  "category": "sweets",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 175
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 700
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "ragi-murukulu",
+  "name": "Ragi Murukulu",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 150
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 580
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "ravva-laddu",
+  "name": "Ravva Laddu",
+  "category": "sweets",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 320
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "sambar-powder",
+  "name": "Sambar Powder",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 180
+   },
+   {
+    "label": "500 g",
+    "price": 350
+   },
+   {
+    "label": "1 kg",
+    "price": 640
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ },
+ {
+  "slug": "sunnundalu",
+  "name": "Sunnundalu",
+  "category": "sweets",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 320
+   },
+   {
+    "label": "1 kg",
+    "price": 640
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "telangana-chekkalu-rice-crackers",
+  "name": "Telangana Chekkalu (Rice Crackers)",
+  "category": "snacks",
+  "veg": true,
+  "tagline": "",
+  "bestseller": true,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 150
+   },
+   {
+    "label": "500 g",
+    "price": 240
+   },
+   {
+    "label": "1 kg",
+    "price": 400
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "tomato-pickle",
+  "name": "Tomato Pickle",
+  "category": "pickles",
+  "veg": true,
+  "tagline": "",
+  "bestseller": true,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 160
+   },
+   {
+    "label": "500 g",
+    "price": 300
+   },
+   {
+    "label": "1 kg",
+    "price": 560
+   }
+  ],
+  "garlicOption": true,
+  "jarExtra": 20,
+  "shelfLifeDays": 15
+ },
+ {
+  "slug": "upma-ravva",
+  "name": "Upma Ravva",
+  "category": "instant-mix",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 100
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 300
+ },
+ {
+  "slug": "vellulli-karam",
+  "name": "Vellulli Karam",
+  "category": "podis",
+  "veg": true,
+  "tagline": "",
+  "bestseller": false,
+  "variants": [
+   {
+    "label": "250 g",
+    "price": 200
+   },
+   {
+    "label": "500 g",
+    "price": 400
+   },
+   {
+    "label": "1 kg",
+    "price": 700
+   }
+  ],
+  "garlicOption": false,
+  "jarExtra": null,
+  "shelfLifeDays": 30
+ }
+]
