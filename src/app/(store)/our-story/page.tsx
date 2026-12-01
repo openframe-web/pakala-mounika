@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { brand } from "@/lib/brand";
 import { PageHero } from "@/components/PageHero";
-import { ProductArt } from "@/components/ProductArt";
+import { Picture } from "@/components/Picture";
 
 export const metadata: Metadata = {
   title: "Our story",
@@ -30,9 +30,9 @@ export default function StoryPage() {
       </article>
 
       <section className="container-x grid gap-6 pb-16 sm:grid-cols-3">
-        {["laddu:boondi", "jar:avakaya", "laddu:nuvvula"].map((a) => (
-          <div key={a} className="relative aspect-[4/5] overflow-hidden rounded-[1.8rem] shadow-soft">
-            <ProductArt art={a} className="h-full w-full" />
+        {[["making", "laddu:boondi"], ["avakaya", "jar:avakaya"], ["assorted", "laddu:nuvvula"]].map(([k, a]) => (
+          <div key={k} className="relative aspect-[4/5] overflow-hidden rounded-[1.8rem] shadow-soft">
+            <Picture k={k} art={a} sizes="(min-width: 640px) 33vw, 92vw" />
           </div>
         ))}
       </section>

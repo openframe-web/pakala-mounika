@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import { ProductArt } from "../ProductArt";
 
@@ -34,6 +35,12 @@ export function ProductGallery({ images, art, name }: { images: { url: string; a
           <ProductArt art={art} title={name} className="h-full w-full" />
         )}
       </div>
+      {current?.url.startsWith("/photos/") && (
+        <p className="mt-3 text-xs text-muted">
+          Representative photo of {name}, not of our own batch.{" "}
+          <Link href="/photo-credits" className="underline underline-offset-2 hover:text-cocoa">Photo credit</Link>
+        </p>
+      )}
       {images.length > 1 && (
         <div className="mt-4 grid grid-cols-5 gap-3">
           {images.map((img, k) => (

@@ -1,12 +1,20 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Flame, Gift, HandHeart, Leaf, PackageCheck, ShieldCheck, Sparkles, Truck, MessageCircle, Clock } from "lucide-react";
 import { brand, whatsappLink } from "@/lib/brand";
 import { getBanners, getCategories, getFeaturedReviews, listProducts } from "@/lib/catalog";
 import { ProductCard } from "@/components/ProductCard";
-import { HeroArt, ProductArt } from "@/components/ProductArt";
+import { ProductArt } from "@/components/ProductArt";
+import { Picture } from "@/components/Picture";
 import { SectionHeading, Stars } from "@/components/ui/bits";
 import { Newsletter } from "@/components/Newsletter";
 import { Reveal } from "@/components/ui/Reveal";
+
+const CATEGORY_PHOTO: Record<string, string> = {
+  sweets: "boondi",
+  snacks: "murukku",
+  pickles: "mango-pot",
+};
 
 const CATEGORY_ART: Record<string, string> = {
   sweets: "laddu:boondi",
@@ -72,8 +80,9 @@ export default async function Home() {
 
           <div className="relative mx-auto w-full max-w-[34rem]">
             <div className="relative aspect-[4/4.4] overflow-hidden rounded-t-[16rem] rounded-b-[2rem] border border-gold-soft/50 bg-gradient-to-b from-[#fff2d6] to-[#f3dcb3] shadow-lift">
-              <div aria-hidden className="absolute inset-3 rounded-t-[15rem] rounded-b-[1.6rem] border border-gold/30" />
-              <HeroArt className="absolute inset-x-0 bottom-0 h-[92%] w-full animate-float [animation-duration:9s]" />
+              
+              <Picture k="buniya" art="laddu:boondi" priority sizes="(min-width: 1024px) 34rem, 92vw" />
+              <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-cocoa/25 via-transparent to-transparent" />
             </div>
             <div className="absolute -left-3 top-[52%] hidden animate-fade-up rounded-2xl bg-ivory/95 px-4 py-3 shadow-lift backdrop-blur [animation-delay:.4s] sm:block">
               <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-gold">Made to order</p>
@@ -125,7 +134,7 @@ export default async function Home() {
             {categories.map((c, i) => (
               <Reveal key={c.slug} delay={i * 70} className={i === 0 ? "col-span-2 lg:col-span-1" : ""}>
                 <Link href={`/shop/${c.slug}`} className="group relative block aspect-[4/5] overflow-hidden rounded-[1.6rem] bg-sand shadow-soft">
-                  <ProductArt art={CATEGORY_ART[c.slug] ?? null} title={c.name} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
+                  <Picture k={CATEGORY_PHOTO[c.slug] ?? ""} art={CATEGORY_ART[c.slug] ?? ""} title={c.name} sizes="(min-width: 1024px) 20vw, 50vw" className="transition-transform duration-[1.2s] group-hover:scale-105" />
                   <div className="absolute inset-0 bg-gradient-to-t from-cocoa/85 via-cocoa/10 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-5 text-ivory">
                     <p className="font-telugu text-sm text-gold-soft">{c.teluguName}</p>
@@ -193,10 +202,10 @@ export default async function Home() {
             </ol>
           </div>
           <div className="grid grid-cols-2 gap-4">
-            {["laddu:nuvvula", "laddu:ravva", "laddu:dryfruit", "laddu:ragi"].map((a, i) => (
-              <Reveal key={a} delay={i * 90} className={i % 2 ? "translate-y-8" : ""}>
+            {[["making", "laddu:nuvvula"], ["making-wok", "laddu:ravva"], ["boondi", "laddu:dryfruit"], ["sunnundalu", "laddu:ragi"]].map(([k, a], i) => (
+              <Reveal key={k} delay={i * 90} className={i % 2 ? "translate-y-8" : ""}>
                 <div className="relative aspect-square overflow-hidden rounded-[1.6rem] ring-1 ring-gold-soft/20">
-                  <ProductArt art={a} className="h-full w-full" />
+                  <Picture k={k} art={a} sizes="(min-width: 1024px) 22vw, 45vw" />
                 </div>
               </Reveal>
             ))}
@@ -212,7 +221,11 @@ export default async function Home() {
             {laddus.map((p) => (
               <Link key={p.id} href={`/products/${p.slug}`} className="group w-[44%] shrink-0 snap-start sm:w-auto">
                 <div className="relative aspect-square overflow-hidden rounded-full border-4 border-white shadow-soft transition duration-500 group-hover:shadow-lift">
-                  <ProductArt art={p.art} title={p.name} className="h-full w-full scale-125 transition-transform duration-700 group-hover:scale-[1.35]" />
+                  {p.image?.startsWith("/photos/") ? (
+                    <Image src={p.image} alt={p.imageAlt ?? p.name} fill sizes="(min-width: 1024px) 16vw, 44vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                  ) : (
+                    <ProductArt art={p.art} title={p.name} className="h-full w-full scale-125 transition-transform duration-700 group-hover:scale-[1.35]" />
+                  )}
                 </div>
                 <p className="mt-4 text-center font-display text-xl leading-tight group-hover:text-saffron-deep">{p.name}</p>
                 <p className="text-center text-sm text-muted">from ₹{p.minPrice}</p>
@@ -226,7 +239,7 @@ export default async function Home() {
       <section className="bg-cream py-20 sm:py-28">
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:items-center">
           <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2rem] shadow-lift">
-            <ProductArt art="laddu:boondi" title="A brass plate of boondi laddus with marigolds" className="h-full w-full" />
+            <Picture k="tradition" art="laddu:boondi" sizes="(min-width: 1024px) 28rem, 92vw" />
           </div>
           <div>
             <p className="eyebrow">Our story</p>
@@ -340,7 +353,11 @@ export default async function Home() {
               {gifts.map((p) => (
                 <Link key={p.id} href={`/products/${p.slug}`} className="group rounded-[1.4rem] bg-ivory/5 p-2 ring-1 ring-ivory/10 transition hover:bg-ivory/10">
                   <div className="relative aspect-square overflow-hidden rounded-[1.1rem]">
-                    <ProductArt art={p.art} title={p.name} className="h-full w-full transition duration-700 group-hover:scale-105" />
+                    {p.image?.startsWith("/photos/") ? (
+                      <Image src={p.image} alt={p.imageAlt ?? p.name} fill sizes="(min-width: 1024px) 18vw, 45vw" className="object-cover transition duration-700 group-hover:scale-105" />
+                    ) : (
+                      <ProductArt art={p.art} title={p.name} className="h-full w-full transition duration-700 group-hover:scale-105" />
+                    )}
                   </div>
                   <p className="px-2 pb-1 pt-3 font-display text-[1.2rem] leading-tight">{p.name}</p>
                   <p className="px-2 pb-2 text-xs text-ivory/60">from ₹{p.minPrice}</p>
