@@ -36,7 +36,10 @@ async function connect(): Promise<DB> {
   const { PGlite } = await import("@electric-sql/pglite");
   const { drizzle } = await import("drizzle-orm/pglite");
   const { migrate } = await import("drizzle-orm/pglite/migrator");
-  const dir = process.env.PGLITE_DIR ?? path.join(process.cwd(), "data", "pglite");
+  // Serverless hosts (e.g. Vercel) only allow writes in /tmp. Data stored there is
+// temporary — set DATABASE_URL for a real deployment.
+  const dir =
+    process.env.PGLITE_DIR ?? (process.env.VERCEL ? "/tmp/pglite" : path.join(process.cwd(), "data", "pglite"));
   const { mkdirSync } = await import("node:fs");
   mkdirSync(dir, { recursive: true });
   const client = new PGlite(dir);
