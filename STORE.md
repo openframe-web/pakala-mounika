@@ -45,7 +45,7 @@ Open http://localhost:3000. With no `DATABASE_URL`, an embedded Postgres (PGlite
 3. **Payments (Razorpay):** set `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, and add a webhook to `https://<site>/api/payments/razorpay/webhook` for `payment.captured` and `order.paid` with `RAZORPAY_WEBHOOK_SECRET`. Payments are verified by signature on the server, and the webhook backs up the browser callback.
 4. **Email (Resend):** set `RESEND_API_KEY`, `EMAIL_FROM` (a verified domain) and optionally `ADMIN_NOTIFY_EMAIL`.
 5. **Secrets:** set `AUTH_SECRET` (long random string), `NEXT_PUBLIC_SITE_URL`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`.
-6. **Deploy (Vercel):** import the GitHub repository, set **Root Directory** to `laddu-store`, add the variables above under **Settings → Environment Variables**, and set the production branch. Every push then deploys automatically. Any other Node host works too; all variables are listed in `.env.example`.
+6. **Deploy (Vercel):** import the GitHub repository (`vercel.json` marks it as a Next.js app), add the variables above under **Settings → Environment Variables**, and set the production branch. Every push then deploys automatically. Any other Node host works too; all variables are listed in `.env.example`.
 
 > On serverless hosts always set `DATABASE_URL`; the embedded local database is for development only.
 

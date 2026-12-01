@@ -1,5 +1,4 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "builds": [{ "src": "laddu-store/package.json", "use": "@vercel/next" }],
-  "routes": [{ "src": "/(.*)", "dest": "/laddu-store/$1" }]
+  "framework": "nextjs"
 }
