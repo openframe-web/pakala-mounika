@@ -13,7 +13,7 @@ import { Reveal } from "@/components/ui/Reveal";
 const CATEGORY_PHOTO: Record<string, string> = {
   sweets: "boondi",
   snacks: "murukku",
-  pickles: "mango-pot",
+  pickles: "avakaya",
 };
 
 const CATEGORY_ART: Record<string, string> = {

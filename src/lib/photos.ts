@@ -53,6 +53,19 @@ export const PHOTOS: Record<string, Photo> = {
       "source": "https://commons.wikimedia.org/wiki/File:Ariselu.jpg"
     }
   },
+  "benne-murukku": {
+    "src": "/photos/benne-murukku.webp",
+    "alt": "Butter murukku served on a woven mat with flowers",
+    "width": 1280,
+    "height": 1024,
+    "credit": {
+      "title": "Benne Mucchore.jpg",
+      "author": "Vaidehi Pujary",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Benne_Mucchore.jpg"
+    }
+  },
   "boondi": {
     "src": "/photos/boondi.webp",
     "alt": "Four boondi laddus on a cream plate",
@@ -130,6 +143,32 @@ export const PHOTOS: Record<string, Photo> = {
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Laddu_tradition.jpg"
     }
+  },
+  "sunnundalu": {
+    "src": "/photos/sunnundalu.webp",
+    "alt": "Minapa sunnundalu (urad dal laddus) on a steel plate",
+    "width": 1280,
+    "height": 951,
+    "credit": {
+      "title": "Minapa Sunnundalu.jpg",
+      "author": "మురళీకృష్ణ ముసునూరి",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Minapa_Sunnundalu.jpg"
+    }
+  },
+  "ravva": {
+    "src": "/photos/ravva.webp",
+    "alt": "A pile of ravva laddus studded with cashews and raisins",
+    "width": 1280,
+    "height": 850,
+    "credit": {
+      "title": "Rava Laddu.jpg",
+      "author": "Sudiptorana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rava_Laddu.jpg"
+    }
   }
 };
 
@@ -138,7 +177,10 @@ export const PRODUCT_PHOTOS: Record<string, string> = {
   "boondi-laddu": "boondi",
   "ariselu": "ariselu",
   "mango-pickle-avakaya": "avakaya",
-  "murukulu-karapusa": "murukku"
+  "murukulu-karapusa": "murukku",
+  "sunnundalu": "sunnundalu",
+  "ravva-laddu": "ravva",
+  "butter-murukulu": "benne-murukku"
 };
 
 export const photo = (key: string): Photo | undefined => PHOTOS[key];
